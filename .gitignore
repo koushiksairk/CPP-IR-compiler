@@ -1,0 +1,20 @@
+# Compiled binaries
+a.out
+my_compiler
+*.o
+*.out
+
+# OS & WSL metadata
+__MACOSX/
+*Zone.Identifier
+
+# Provided skeleton files, tests & spec
+execute.cc
+execute.h
+lexer.cc
+lexer.h
+inputbuf.cc
+inputbuf.h
+provided_tests/
+test1.sh
+*.pdf
